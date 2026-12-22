@@ -1,11 +1,11 @@
 {
-  "notes": "# MyroHub 0.1.1\nПри новой установке лаунчер автоматически проверяет и устанавливает подписанные обновления при запуске и каждые 30 минут. Установка откладывается, пока через лаунчер запущена игра. Выбор в настройках сохраняется. В комплект входит Vh 4.1.1 для Standard Procedures.",
+  "notes": "# MyroHub 0.1.1\nПри новой установке лаунчер автоматически проверяет и устанавливает подписанные обновления при запуске и каждые 30 минут. Установка откладывается, пока через лаунчер запущена игра. Выбор в настройках сохраняется. В сборку вернули Vh 4.1.0 для Standard Procedures 1.0.6. Для перехода с 0.1.0 или предыдущей сборки 0.1.1 один раз запустите новый установщик вручную.",
   "version": "0.1.1",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSU1ovczBwVnV4dmpaTk0vRWdhSmlCdmtkV21qYUhZUElzZzFNVUZjOHpkU21Vd29VVnZPN3hNcTdCS3h0WEdUdUNmVjRBSmlQQ1BVKzlHcGErYzVMd09TVXlYVVRqOHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU0NjIxCWZpbGU6TXlyb0h1Yi1TZXR1cC5leGUJdmVyc2lvbjowLjEuMQpTc2hFZWppb0RkRldOQWZQRkMwYkJoRXlubWo0US8yL2toWVFHT0FIRi92M3NnRFRrR0hJNHZuajBpdEVzSHZoZXBzaVA3c2Y3VURPRTdGbEV2NHFEUT09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSU1ovczBwVnV4dmlySlRyN1hVNXNyQjJjQUs4RTNMc2Z2UkNqeFhLcVdXTzdJVm9XQTd0czVNd3hhL2N6V3JJUjQ1ODQ4cWFqUUx2Qk9xOG9yK0VZMHVYM1lMT1hTeUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU1MjQ3CWZpbGU6TXlyb0h1Yi1TZXR1cC5leGUJdmVyc2lvbjowLjEuMQpJRkJPRHNmZHJGdVMzc2twNGtjdWF5VzFwRnFyMVJ3SWVFQkxxOHBMdlhWQmlNMlVhT2NZQkxUYUxUS2FWcjBOZjlNV2R6YlNqSDZhRFQ4NlNYYXhBQT09Cg==",
       "url": "https://github.com/Myrosabi/MyroHub-Releases/releases/download/v0.1.1/MyroHub-Setup.exe"
     }
   },
-  "pub_date": "2026-12-22T15:50:21Z"
+  "pub_date": "2026-12-22T16:00:47Z"
 }
