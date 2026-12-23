@@ -1,11 +1,11 @@
 {
-  "pub_date": "2026-12-23T10:31:44Z",
+  "pub_date": "2026-12-23T11:09:08Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Myrosabi/MyroHub-Releases/releases/download/v0.1.5/MyroHub-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSU1ovczBwVnV4dnNibFc3Z1B2eHA3N0xNTnpaTTNJa1p0c1JaTHRoNGFaaVlEZnFNd2FNVEkwNXFlbTdrNXFFNE9XS1YrNDA0MGN0bXQvcGhhdGFRZG1YaUdwZGMzbVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIxODkzCWZpbGU6TXlyb0h1Yi1TZXR1cC5leGUJdmVyc2lvbjowLjEuNQpoNk5ncEVRQ3laaFRBbHREYXAyQUwyaCttNWVyYWY4Wi81eFFJZUtzQ1hTc1FqbDZqZnlTSEJobWt1ajR2M052bWVvOXJWM0k4aTQzSzF6d2pYNlpEdz09Cg=="
+      "url": "https://github.com/Myrosabi/MyroHub-Releases/releases/download/v0.1.6/MyroHub-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSU1ovczBwVnV4dm5YRFlGMWJWUDVXakQ2Z0tBcXhpRTVCY3hMMFZVenk3RGlLZWZLYUdDMldZV293VWRTZTRiL3U0dVZwcTR5dnBnUDhuZzh6TytCUHZFWEtSeFZQN1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI0MDc5CWZpbGU6TXlyb0h1Yi1TZXR1cC5leGUJdmVyc2lvbjowLjEuNgp0bWY0LzVWZTQwU1RIL2tiQ0pMMDk0R2d0WGpsL0RjWGNxK01pVFI3eUVSK2Q3VG5rSVZmQ3RkNFFKM3BtUDBsZTAzV0Rhc2wrR2tVNDBJV0ZnOHFBZz09Cg=="
     }
   },
-  "version": "0.1.5",
-  "notes": "# MyroHub 0.1.5\n\nВ Discord теперь видно, когда вы открыли MyroHub и во что играете через лаунчер. В профиле отображается время с начала игры.\n\nИнтеграция включена по умолчанию. Отключить её можно в «Настройки → Интеграция с Discord». Выбор сохраняется после перезапуска. Если закрыть и снова открыть Discord, статус восстановится автоматически.\r\n"
+  "version": "0.1.6",
+  "notes": "# MyroHub 0.1.6\n\nVh 4.2.0 для Standard Procedures. Undercover — F7 включает и выключает метки с названиями предметов на земле. Клавишу можно изменить в меню Insert.\r\n"
 }
