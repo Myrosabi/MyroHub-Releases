@@ -1,11 +1,11 @@
 {
-  "pub_date": "2026-12-23T11:35:46Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Myrosabi/MyroHub-Releases/releases/download/v0.1.8/MyroHub-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSU1ovczBwVnV4dml1VXU5cVNNS0ZNNC9NRTNwb1RSSDhpYkhpSXliNmtVSFRNWnVQdzFwVFlFSjJNZm1ucGZYdm5ZS1hIcTNNcXQzbnVYanB2UERKRzJzVERIbjMyQndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI1NzE0CWZpbGU6TXlyb0h1Yi1TZXR1cC5leGUJdmVyc2lvbjowLjEuOApPTWw5dXBOYTNJVlVGc1h2c1FWOUFHYXhRcmREbk03ZEdDVjhOL21XTGZWbW0zanhJUU5wTXkxcFRtT3dKeHlsZDBMam1pVXBkNmtIV1ppdnZqR2tBZz09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSU1ovczBwVnV4dnJQZkdNd24vTXJrOERHK21kQnQwb1kvZzhZcit4OExzSUVKYlppSm1nR0pQQlBoYTBnVVYxRlBOSmtLTU1KdkdQQ3c2bXM2dFJTd3VSSjExTmFxYVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ2NjA4CWZpbGU6TXlyb0h1Yi1TZXR1cC5leGUJdmVyc2lvbjowLjEuOQp4Q1ZVd0gyV0lCa0p1WnM0UzZ6dnRVQ3lnZHhtSE9IaTBaNjJQdzU2RmRGMzkzWkFNU2o2dXJzczgzYzR2QlR0Z1E2aUx0MTNMbXduYWFuUmpCMUpDUT09Cg==",
+      "url": "https://github.com/Myrosabi/MyroHub-Releases/releases/download/v0.1.9/MyroHub-Setup.exe"
     }
   },
-  "version": "0.1.8",
-  "notes": "# MyroHub 0.1.8\n\nПосле обновления Standard Procedures можно продолжить установку Vh с предупреждением, если новая сборка Steam ещё не проверена. MyroHub проверит папку игры, состояние обновления и целостность архива, затем сохранит исходные файлы.\n\nЕсли игра не запускается, выберите «Отключить и восстановить файлы» в карточке игры. Версия Vh осталась 4.2.0.\r\n"
+  "version": "0.1.9",
+  "notes": "# MyroHub 0.1.9\n\nВнизу боковой панели появилась вкладка «Профиль». Введите ник длиной до 24 символов и нажмите «Сохранить ник». Он сразу появится в боковой панели.\n\nПри входе в аккаунт ник сохраняется в профиле. В режиме инкогнито ник хранится на этом компьютере. Войти в аккаунт или выйти из него теперь можно на вкладке «Профиль».\r\n",
+  "pub_date": "2026-12-23T17:24:24Z"
 }
