@@ -1,11 +1,11 @@
 {
-  "notes": "# MyroHub 0.1.4\nТеперь можно создать аккаунт по электронной почте и синхронизировать избранное между компьютерами. Для подтверждения откройте ссылку в письме и вернитесь в MyroHub. Для входа без аккаунта нажмите «Продолжить инкогнито».",
+  "notes": "# MyroHub 0.1.4\nТеперь можно создать аккаунт по электронной почте и синхронизировать избранное между компьютерами. Для подтверждения откройте ссылку в письме и вернитесь в MyroHub. Для входа без аккаунта нажмите «Продолжить инкогнито».\nMyroHub автоматически ищет игру в библиотеках Steam. Если игра не найдена, нажмите «Выбрать папку игры».",
   "version": "0.1.4",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSU1ovczBwVnV4dnV5ckM2VmlqOXlkM04xLy9NVzdxVUFRcHJENVk3Mi9xSGIyRGFtYzZiQzZYY2E0eUI1S3d4TE1BTkRKYmtTT1RrUWY0U2J3ajlmMDAvSng1L2RvdndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU4ODU3CWZpbGU6TXlyb0h1Yi1TZXR1cC5leGUJdmVyc2lvbjowLjEuNApyT2Y5aEkzVmo5b3duKzVMcXpvMjA5SDNicTNDT1JRdXVRdURXR29FblhFcVJ2OG1RcGUzamc3d2hNdkhXenMyL0Ezelo4L2RRWnp5cU9STWFjdCtEZz09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSU1ovczBwVnV4dmhRcGN6d204NktJbE1jMU5XdVhDZXlDQ01QeFl5YVp3QVVFOGhkcXFGQ0NodFVvY2VtWkh1bGU3WU9mUzBhanhlY3VobVhES21OMVhCOEpBcHdieVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIxMTc4CWZpbGU6TXlyb0h1Yi1TZXR1cC5leGUKN0pKSm43SFN1V1JFRmZTblQxUnR4NnEyK09jbkp2SFRaV29LeHhYOUNlNHBkeTIzSWFab1lYWlBNbWxOSXlHQVpnYTJuMlc0R3F5ZTgzWkFTZVdZQ2c9PQo=",
       "url": "https://github.com/Myrosabi/MyroHub-Releases/releases/download/v0.1.4/MyroHub-Setup.exe"
     }
   },
-  "pub_date": "2026-12-22T17:01:10Z"
+  "pub_date": "2026-12-23T10:19:56Z"
 }
