@@ -1,11 +1,11 @@
 {
-  "pub_date": "2026-12-23T11:17:07Z",
+  "pub_date": "2026-12-23T11:35:46Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Myrosabi/MyroHub-Releases/releases/download/v0.1.7/MyroHub-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSU1ovczBwVnV4dnVsb1hXTkdaSXA4S24xV1lrYzEwMG92bHlZUXhSUUxkam1NVkgvSThWWk1ZL1pRcTN4NkZlS1EvMEI0bFR6b1N6aFQ0TGhQOGNmTlBwQVZrNVQ3YlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI0NjAyCWZpbGU6TXlyb0h1Yi1TZXR1cC5leGUJdmVyc2lvbjowLjEuNwp1R2VVVUJzelE0bVFDL1ljMUl1blBpdnlmZUx5NWZ4b21WOHQxaldWUDM0ZzlCNmpZeitUWXF4MTR5enozbXl0bzB2WEROUWlRME9EL2VOVDRINDZEdz09Cg=="
+      "url": "https://github.com/Myrosabi/MyroHub-Releases/releases/download/v0.1.8/MyroHub-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSU1ovczBwVnV4dml1VXU5cVNNS0ZNNC9NRTNwb1RSSDhpYkhpSXliNmtVSFRNWnVQdzFwVFlFSjJNZm1ucGZYdm5ZS1hIcTNNcXQzbnVYanB2UERKRzJzVERIbjMyQndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI1NzE0CWZpbGU6TXlyb0h1Yi1TZXR1cC5leGUJdmVyc2lvbjowLjEuOApPTWw5dXBOYTNJVlVGc1h2c1FWOUFHYXhRcmREbk03ZEdDVjhOL21XTGZWbW0zanhJUU5wTXkxcFRtT3dKeHlsZDBMam1pVXBkNmtIV1ppdnZqR2tBZz09Cg=="
     }
   },
-  "version": "0.1.7",
-  "notes": "# MyroHub 0.1.7\n\nVh обновляется отдельно от лаунчера. При появлении новой версии нажмите «Обновить мод» на карточке игры. MyroHub проверяет подпись издателя и SHA-256 архива. Доступен откат к предыдущей версии. В каталоге уже есть Vh 4.2.0.\r\n"
+  "version": "0.1.8",
+  "notes": "# MyroHub 0.1.8\n\nПосле обновления Standard Procedures можно продолжить установку Vh с предупреждением, если новая сборка Steam ещё не проверена. MyroHub проверит папку игры, состояние обновления и целостность архива, затем сохранит исходные файлы.\n\nЕсли игра не запускается, выберите «Отключить и восстановить файлы» в карточке игры. Версия Vh осталась 4.2.0.\r\n"
 }
